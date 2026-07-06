@@ -1,0 +1,66 @@
+/* App.css - Palaya style */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0e27;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* Input Styles */
+.input-field {
+  background-color: #1b1a4a;
+  border: 1px solid #333;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* SOS Button */
+.sos-button {
+  padding: 20px 60px;
+  font-size: 24px;
+  border-radius: 50px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  background: #e91e63;
+}
+
+.sos-button-active {
+  background: #ff1744;
+}
+
+/* Emergency Contact Buttons */
+.quick-dial {
+  flex: 1;
+  padding: 8px;
+  font-size: 12px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.const-btn {
+  flex: 1;
+  padding: 8px;
+  font-size: 12px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Go Button */
+.go-btn {
+  background: #0b0e27;
+  border: 1px solid #00e5ff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  color: #00e5ff;
+  cursor: pointer;
+}
